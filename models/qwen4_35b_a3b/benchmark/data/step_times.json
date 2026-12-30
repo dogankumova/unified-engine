@@ -1,0 +1,8 @@
+{
+ "note": "Medians over 6,144 tokens as seen by the first of five host threads; the whole step takes 46.8 ms",
+ "ms": {
+  "Programs on the cards": 35.7,
+  "Transfers between host and cards": 8.1,
+  "Waiting": 2.6
+ }
+}

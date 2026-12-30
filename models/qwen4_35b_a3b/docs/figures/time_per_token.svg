@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 156" width="760" height="156" role="img" aria-label="Programs on the cards 35.7 ms, Transfers between host and cards 8.1 ms, Waiting 2.6 ms" font-family="Archivo, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="16" fill="#0E1620" text-anchor="start" font-weight="600">Where the time of a token goes, in ms</text>
+<rect x="20.0" y="50" width="552.0" height="40" fill="#1C54C4"/>
+<text x="30.0" y="75.0" font-size="14" fill="#ffffff" text-anchor="start" font-weight="600">35.7</text>
+<rect x="574.0" y="50" width="123.7" height="40" fill="#A9C1F0"/>
+<text x="584.0" y="75.0" font-size="14" fill="#0E1620" text-anchor="start" font-weight="600">8.1</text>
+<rect x="699.7" y="50" width="38.3" height="40" fill="#DDE2E8"/>
+<text x="709.7" y="75.0" font-size="14" fill="#0E1620" text-anchor="start" font-weight="600">2.6</text>
+<rect x="20.0" y="101" width="12" height="12" fill="#1C54C4"/>
+<text x="38.0" y="112.0" font-size="13" fill="#0E1620" text-anchor="start" font-weight="400">Programs on the cards</text>
+<rect x="260.0" y="101" width="12" height="12" fill="#A9C1F0"/>
+<text x="278.0" y="112.0" font-size="13" fill="#0E1620" text-anchor="start" font-weight="400">Transfers between host and cards</text>
+<rect x="500.0" y="101" width="12" height="12" fill="#DDE2E8"/>
+<text x="518.0" y="112.0" font-size="13" fill="#0E1620" text-anchor="start" font-weight="400">Waiting</text>
+<text x="20.0" y="140.0" font-size="12" fill="#5A6470" text-anchor="start" font-weight="400">Medians over 6,144 tokens as seen by the first of five host threads; the whole step takes 46.8 ms</text>
+</svg>

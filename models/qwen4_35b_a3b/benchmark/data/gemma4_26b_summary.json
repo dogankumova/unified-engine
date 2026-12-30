@@ -1,0 +1,36 @@
+{
+ "model": "Gemma 4 26B-A4B",
+ "measured": "2026-12-29",
+ "firmware": "d0d2434e",
+ "settings": {
+  "experts_skipped_below": 0.08,
+  "head_words": 163200,
+  "vocabulary": 262144
+ },
+ "idle_watts": 80.115966384138,
+ "prefill": {
+  "tokens_per_s": 28.185561286717114,
+  "watts": 117.12779517136063
+ },
+ "decode": {
+  "tokens_per_s": 24.792150763900374,
+  "ms_per_token": 40.33534684114986,
+  "watts": 119.36030480660726,
+  "joules_per_token": 4.814439293439871,
+  "joules_per_token_above_idle": 1.5829340018217612
+ },
+ "fastest_token_per_s": 28.133103564703198,
+ "answers_below_32_tokens_per_s": [
+  26.098820061902423,
+  26.568245839808995
+ ],
+ "context_tokens_per_s": [
+  24.076992956633102,
+  23.19092444913175,
+  22.389382674868294,
+  21.272099821322673,
+  20.78884068025309,
+  20.554959827498923,
+  20.334452496058017
+ ]
+}
